@@ -98,18 +98,6 @@
   <img src="https://img.shields.io/badge/C-0b3f52?style=for-the-badge&logo=c&logoColor=8fe6f5" alt="C">
   <img src="https://img.shields.io/badge/C%2B%2B-0b3f52?style=for-the-badge&logo=cplusplus&logoColor=8fe6f5" alt="C++">
   <img src="https://img.shields.io/badge/Python-0b3f52?style=for-the-badge&logo=python&logoColor=8fe6f5" alt="Python">
-  <img src="https://img.shields.io/badge/JavaScript-0b3f52?style=for-the-badge&logo=javascript&logoColor=8fe6f5" alt="JavaScript">
-  <img src="https://img.shields.io/badge/C%23-0b3f52?style=for-the-badge&logo=dotnet&logoColor=8fe6f5" alt="C#">
-  <img src="https://img.shields.io/badge/MATLAB-0b3f52?style=for-the-badge" alt="MATLAB">
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Three.js-0b3f52?style=for-the-badge&logo=threedotjs&logoColor=8fe6f5" alt="Three.js">
-  <img src="https://img.shields.io/badge/WebGL-0b3f52?style=for-the-badge&logo=webgl&logoColor=8fe6f5" alt="WebGL">
-  <img src="https://img.shields.io/badge/WebAssembly-0b3f52?style=for-the-badge&logo=webassembly&logoColor=8fe6f5" alt="WebAssembly">
-  <img src="https://img.shields.io/badge/Unity-0b3f52?style=for-the-badge&logo=unity&logoColor=8fe6f5" alt="Unity">
-  <img src="https://img.shields.io/badge/Node.js-0b3f52?style=for-the-badge&logo=nodedotjs&logoColor=8fe6f5" alt="Node.js">
-  <img src="https://img.shields.io/badge/Firebase-0b3f52?style=for-the-badge&logo=firebase&logoColor=8fe6f5" alt="Firebase">
-  <img src="https://img.shields.io/badge/Git-0b3f52?style=for-the-badge&logo=git&logoColor=8fe6f5" alt="Git">
 </p>
 
 <h2 align="center">📈 GitHub stats</h2>
@@ -128,7 +116,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jarif-alam-b21aba221"><img src="https://img.shields.io/badge/LinkedIn-0b3f52?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/jarif-alam-799922458/"><img src="https://img.shields.io/badge/LinkedIn-0b3f52?style=for-the-badge" alt="LinkedIn"></a>
   <a href="https://github.com/jarifalam13"><img src="https://img.shields.io/badge/jarifalam13-0b3f52?style=for-the-badge&logo=github&logoColor=8fe6f5" alt="My other GitHub account, jarifalam13"></a>
   <a href="https://bracuduburi.com/"><img src="https://img.shields.io/badge/BRACU%20Duburi-0b3f52?style=for-the-badge" alt="BRACU Duburi website"></a>
 </p>
